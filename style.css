@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    height: 100vh;
+    background-color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.calculator button {
+    cursor: pointer;
+}
+.container input,button{
+    padding: 10px;
+    font-size: 30px;
+    
+}
+
+.operators {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+
+#equal {
+    grid-column-start: 3;
+    grid-column-end: 5;
+}
+
+#\30 {
+     grid-column-start: 1;
+    grid-column-end: 3;
+}
+

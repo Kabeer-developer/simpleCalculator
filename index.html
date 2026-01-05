@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <div class="display">
+                <h1>Simple Calculator</h1>
+                <input type="number" id="display" placeholder="Enter a Number">
+                
+            </div>
+            <div class="operators">
+                    <button class="operator" id="clear" data-action="clear">C</button>
+                    <button class="operator" id="delete" data-action="delete">DEL</button>
+                    <button class="operator" id="divide" data-value="/">/</button>
+                    <button class="operator" id="multiply" data-value="*">*</button>
+                    <button id="7" data-value="7">7</button>
+                    <button id="8" data-value="8">8</button>
+                    <button id="9" data-value="9">9</button>
+                    <button class="operator" id="subtract" data-value="-">-</button>
+                    <button id="4" data-value="4">4</button>
+                    <button id="5" data-value="5">5</button>
+                    <button id="6" data-value="6">6</button>
+                    <button class="operator" id="add" data-value="+">+</button>
+                    <button id="1" data-value="1">1</button>
+                    <button id="2" data-value="2">2</button>
+                    <button id="3" data-value="3">3</button>
+                    <button class="operator" id="percentage" data-value="%">%</button>
+                    
+                    <button id="0" data-value="0">0</button>
+                    <button class="operator" id="equal" data-action="equals">=</button>
+                </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
